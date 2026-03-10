@@ -1,0 +1,279 @@
+.container{
+    border: 2px solid black;
+}
+.row{
+    border:2px solid red;
+}
+.col, .col-2, .col-5 .col-4, .col-3, .col-6, .col-12, .col-lg-6, .col-md-6, .col-lg-3{
+    border: 2px solid green;
+}
+
+
+/* responsive.html */
+
+.main{
+    width:90%;
+    margin:auto;
+    border:2px solid black;
+    height: 100vh;
+}
+.sub{
+    width:100%;
+    border:2px solid red;
+    height:30%;
+    display:flex;
+    
+}
+.subchild1{
+    width:60%;
+    height:100%;
+    background-color: aqua;
+    padding:20px;
+    box-sizing: border-box;
+}
+.subchild2{
+    width:40%;
+    height:100%;
+    background-color: tomato;
+    padding:20px;
+    box-sizing: border-box;
+}
+.subchild3{
+    width:20%;
+    height:100%;
+    background-color: lightcoral;
+    padding:20px;
+    box-sizing: border-box;
+}
+.subchild4{
+    width:50%;
+    height:100%;
+    background-color: lightgreen;
+    padding:20px;
+    box-sizing: border-box;
+}
+.subchild5{
+    width:30%;
+    height:100%;
+    background-color: lightseagreen;
+    padding:20px;
+    box-sizing: border-box;
+}
+.subchild6{
+    width:50%;
+    height:100%;
+    background-color: lightsalmon;
+    padding:20px;
+    box-sizing: border-box;
+}
+.subchild7{
+    width:50%;
+    height:100%;
+    background-color: lightslategray;
+    padding:20px;
+    box-sizing: border-box;
+}
+
+/* large screen */
+@media (max-width: 1199px){
+    .main{
+        width:90%;
+        margin:auto;
+        border:2px solid black;
+        height: 750px;
+    }
+
+    .sub{
+        width:100%;
+        border:2px solid red;
+        height:250px;
+        display:flex;
+        
+    }
+    .subchild1{
+        width:60%;
+        height:100%;
+        background-color: aqua;
+        padding:20px;
+        padding-bottom:30px;
+        box-sizing: border-box;
+    }
+    .subchild2{
+        width:40%;
+        height:100%;
+        background-color: tomato;
+        padding:20px;
+        box-sizing: border-box;
+        padding-bottom:30px;
+
+    }
+    .subchild3{
+        width:20%;
+        height:100%;
+        background-color: lightcoral;
+        padding:20px;
+        box-sizing: border-box;
+        padding-bottom:30px;
+
+    }
+    .subchild4{
+        width:50%;
+        height:100%;
+        background-color: lightgreen;
+        padding:20px;
+        box-sizing: border-box;
+        padding-bottom:30px;
+
+    }
+    .subchild5{
+        width:30%;
+        height:100%;
+        background-color: lightseagreen;
+        padding:20px;
+        box-sizing: border-box;
+        padding-bottom:30px;
+
+    }
+    .subchild6{
+        width:50%;
+        height:100%;
+        background-color: lightsalmon;
+        padding:20px;
+        box-sizing: border-box;
+        padding-bottom:30px;
+
+    }
+    .subchild7{
+        width:50%;
+        height:100%;
+        background-color: lightslategray;
+        padding:20px;
+        box-sizing: border-box;
+        padding-bottom:30px;
+
+    }
+}
+
+/* medium screen */
+@media(max-width: 991px){
+    .subchild3{
+        width:33%;
+        height:100%;
+        background-color: lightcoral;
+        padding:20px;
+        box-sizing: border-box;
+    }
+    .subchild4{
+        width:34%;
+        height:100%;
+        background-color: lightgreen;
+        padding:20px;
+        box-sizing: border-box;
+    }
+    .subchild5{
+        width:33%;
+        height:100%;
+        background-color: lightseagreen;
+        padding:20px;
+        box-sizing: border-box;
+    }
+
+}
+
+/* small screen */
+@media(max-width: 767px ){
+    .sub{
+        width:100%;
+        border:2px solid red;
+        height:280px;
+        display:flex;
+        
+    }
+}
+
+/* extra small screen */
+
+@media(max-width: 567px){
+    .main{
+        width:90%;
+        margin:auto;
+        border:2px solid black;
+        height: 100vh;
+    }
+    .sub{
+        width:100%;
+        border:2px solid red;
+        height:250px;
+        font-size: 14px;
+        
+    }
+    .sub2{
+        height:300px;
+    }
+    .sub h1{
+        font-size: 24px;
+    }
+    .subchild1{
+        width:100vh;
+        height:100%;
+        background-color: aqua;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+    .subchild2{
+        width:100%;
+        height:100%;
+        background-color: tomato;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+    .subchild3{
+        width:100%;
+        height:100%;
+        background-color: lightcoral;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+    .subchild4{
+        width:100%;
+        height:100%;
+        background-color: lightgreen;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+    .subchild5{
+        width:100%;
+        height:100%;
+        background-color: lightseagreen;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+    .subchild6{
+        width:100%;
+        height:100%;
+        background-color: lightsalmon;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+    .subchild7{
+        width:100%;
+        height:100%;
+        background-color: lightslategray;
+        padding:20px;
+        box-sizing: border-box;
+        font-size: 14px;
+
+    }
+}

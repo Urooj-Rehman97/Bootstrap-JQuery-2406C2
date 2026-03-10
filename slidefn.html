@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <script src="JS/bootstrap.bundle.js"></script>
+    <link rel="stylesheet" href="CSS/jquery-ui.min.css">
+    <script src="JS/jquery.js"></script>
+    <title>Document</title>
+    <style>
+       .container{
+        margin-top: 10px;
+        height:450px;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-around">
+            <div class="col-3">   
+                 <div class="card" style="width: 18rem;">
+                <img src="images/rose.jfif" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Rose Flower</h5>
+                  <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                  <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+              </div></div>
+            <div class="col-3">    
+                <div class="card" style="width: 18rem;">
+                <img src="images/rose.jfif" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Rose Flower</h5>
+                  <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                  <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+              </div></div>
+            <div class="col-3">    
+                <div class="card" style="width: 18rem;">
+                <img src="images/rose.jfif" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Rose Flower</h5>
+                  <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                  <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+              </div></div>
+        </div>
+      </div>
+
+      <br><br><br>
+     <div class="btn_section">
+        <button id="btn1" class="btn btn-info ms-5 me-3">Slide Up</button>
+        <button id="btn2" class="btn btn-info me-3">Slide Down</button>
+        <button id="btn3" class="btn btn-info">Slide Toggle</button>
+     </div>
+
+      <script>
+
+        //SlideUp
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+                $(".row").slideUp(2000);
+            });
+        });
+
+        //SlideDown
+        $(document).ready(function(){
+            $("#btn2").click(function(){
+                $(".row").slideDown(2000);
+            });
+        });
+
+        //SlideToggle
+        $(document).ready(function(){
+            $("#btn3").click(function(){
+                $(".row").slideToggle(2000);
+            });
+        });
+      </script>
+</body>
+</html>

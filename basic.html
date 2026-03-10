@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="JS/jquery.js"></script>
+    <style>
+        .box{
+            width:50%;
+            height:200px;
+            margin:auto;
+            margin-top:100px;
+            padding:30px;
+            border:2px solid black;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h1>Bootstrap & JQuery</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita ut doloremque ullam error aut minus vitae
+            eum iure, nam consequuntur reprehenderit maxime, modi soluta? Voluptatem animi aperiam itaque, odio nam quod
+            ipsam ex unde velit rem natus maiores nisi iste.</p>
+    </div>
+    <script>
+        $(document).ready(function(){
+            let content = $(".box").html();
+            console.log(content);
+        });
+     </script>
+</body>
+
+</html>

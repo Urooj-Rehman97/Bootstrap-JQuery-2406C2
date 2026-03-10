@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <script src="JS/bootstrap.bundle.js"></script>
+    <script src="JS/jquery.js"></script>
+    <title>Document</title>
+    <style>
+        .portion{
+            width:50%;
+            height:400px;
+            margin:auto;
+            margin-top:100px;
+            border: 4px solid red;
+            padding: 20px;
+            box-sizing: border-box;
+
+        }
+        .section{
+            width:60%;
+            height:450px;
+            margin:auto;
+            margin-top:100px;
+            /* border:none; */
+            background-color: lightseagreen;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="portion" id="container">
+        <h1>Class Method in JQuery</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ex facilis consequuntur unde ullam totam nam
+            veritatis atque sapiente qui ipsum sed corrupti, rem saepe perspiciatis. Commodi ducimus labore
+            exercitationem impedit neque ab ad tempore error ex. A corrupti eaque provident ratione vero quidem?
+            Reiciendis placeat beatae praesentium minima, sapiente rem.</p>
+            <ul>
+                <li>addClass</li>
+                <li>removeClass</li>
+                <li>toggleClass</li>
+            </ul>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+
+            //addClass Method
+            // $("#container").click(function(){
+            //     $("#container").addClass('section');
+            // });
+            
+            //removeClass Method
+            $("#container").dblclick(function(){
+                $("#container").removeClass("portion");
+            });
+
+            //toggleClass Method
+            $("#container").click(function(){
+                $("#container").toggleClass('section');
+            });
+        });
+    </script>
+</body>
+
+</html>

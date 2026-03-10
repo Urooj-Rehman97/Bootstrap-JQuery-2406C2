@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="JS/jquery.js"></script>
+    <style>
+        .display{
+            width:50%;
+            border:2px solid green;
+            margin-left:20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form Events</h1>
+    <form action="" id="sform">
+        <input type="text" placeholder="User Name" id="name"><br><br>
+        <input type="email" placeholder = "User Email" id="email"><br><br>
+        <select name="" id="country">
+            <option value="">Select Country</option>
+            <option value="Pakistan">Pakistan</option>
+            <option value="Bangladesh">Bangladesh</option>
+            <option value="Turkey">Turkey</option>
+            <option value="Iran">Iran</option>
+        </select><br><br>
+        <input type="submit">
+    </form>
+    <h3>Your Country:</h3>
+  <div class="display"></div>
+    <script>
+        $(document).ready(function(){
+
+            //focus()
+            $("#name, #email").focus(function(){
+                $(this).css({"border":"2px solid green","height":"40px","outline":"none"});
+            });
+
+            //blur()
+            $("#name, #email").blur(function(){
+                $(this).css({"border":"1px solid black","height":"auto"});
+            });
+
+            //select()
+            $("#name, #email").select(function(){
+                $(this).css("background-color","yellow");
+            });
+
+            //change()
+
+            $("#country").change(function(){
+                let country = $("#country").val();
+                $(".display").html("<b>"+country+"<b>");
+            });
+
+            //submit()
+            $("#sform").submit(function(){
+                alert("Submit Successfully");
+            });
+        });
+    </script>
+</body>
+</html>

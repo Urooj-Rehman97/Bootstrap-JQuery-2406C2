@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/jquery-ui.min.css">
+    <script src="JS/jquery.js"></script>
+    <script src="JS/jquery-ui.js"></script>
+</head>
+<body>
+    
+    <div class="ui-widget">
+        <label for="Courses">Courses: </label>
+        <input type="search" id="course">
+    </div>
+
+    <script>
+        $(document).ready(function(){
+            let courses =[
+                "IT",
+                "Digital Marketing",
+                "SEO",
+                "UI/UX",
+                "Web Development",
+                "E_Commerce"
+            ]
+
+            $("#course").autocomplete({
+                source: courses
+            });
+        });
+    </script>
+</body>
+</html>

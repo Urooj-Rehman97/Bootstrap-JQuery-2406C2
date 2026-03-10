@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <script src="JS/bootstrap.bundle.js"></script>
+    <script src="JS/jquery.js"></script>
+    <style>
+        .box{
+            width:50%;
+            height:200px;
+            margin:auto;
+            margin-top:100px;
+            padding:30px;
+            border:2px solid black;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box" id="box">
+        <h1>Bootstrap & JQuery</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita ut doloremque ullam error aut minus vitae
+            eum iure, nam consequuntur reprehenderit maxime, modi soluta? Voluptatem animi aperiam itaque, odio nam quod
+            ipsam ex unde velit rem natus maiores nisi iste.</p>
+    </div>
+    <!-- <button id="btnhide" class="btn btn-danger ms-5 ">Hide Content</button>
+    <button id="btnshow" class="btn btn-success ms-2 ">Show Content</button> -->
+    <button id="btntoggle" class="btn btn-success ms-5 ">Toggle</button>
+    <script>
+        $(document).ready(function(){
+        $("#box").click(function(){
+            $("#box").css("background-color","aqua");
+        });
+
+        $("#box").dblclick(function(){
+            $("#box").css("background-color","tomato");
+        });
+
+        $("#box").contextmenu(function(){
+            $("#box").css("background-color","lightgreen");
+        });
+        $("#box").mouseenter(function(){
+            $("#box").css("background-color","lightgrey");
+        });
+        $("#box").mouseleave(function(){
+            $("#box").css("background-color","lightblue");
+        });
+
+        //hide Method
+        $("#btnhide").click(function(){
+            $("#box").hide(2000);
+        });
+
+        //show Method
+        $("#btnshow").click(function(){
+            $("#box").show(2000);
+        });
+
+    //Toggle Method
+    $("#btntoggle").click(function(){
+        $("#box").toggle(2000);
+    });
+        });
+     </script>
+</body>
+
+</html>

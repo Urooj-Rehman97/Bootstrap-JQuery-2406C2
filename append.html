@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/bootstrap.css">
+    <script src="JS/bootstrap.bundle.js"></script>
+    <script src="JS/jquery.js"></script>
+    <style>
+        .container{
+            margin-top:100px;
+            border:2px solid black;
+            padding:40px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Append And Prepend Function in Jquery</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem laudantium ullam commodi iusto ducimus
+            perspiciatis provident cupiditate, modi assumenda eos eligendi suscipit praesentium recusandae? Rerum
+            mollitia laboriosam sed, vitae assumenda magni nihil aperiam quaerat adipisci. Corporis dignissimos autem,
+            recusandae doloremque aut laboriosam nesciunt ab velit?</p>
+    </div>
+
+    <script>
+        $(document).ready(function(){
+                    //append fn
+
+            $(".container").click(function(){
+                $(this).append("<h2>Good Bye</h2>");
+            });
+
+            //prepend fn
+            $(".container").click(function(){
+                $(this).prepend("<h2>Hello</h2>");
+            });
+        });
+    </script>
+</body>
+
+</html>
